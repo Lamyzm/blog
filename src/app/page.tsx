@@ -34,7 +34,7 @@ export default async function HomePage() {
       <div className="max-w-[1450px] mx-auto p-4 sm:p-8">
         {/* YouTube Video Section */}
         <section className="mb-12">
-          <div className="mx-auto space-y-8 gap-6 grid grid-cols-[repeat(auto-fit,minmax(420px,1fr))]">
+          <div className="mx-auto space-y-8 gap-6 grid grid-cols-3">
             {(videos ?? []).length === 0 ? (
               <p className="py-20 text-center text-muted-foreground font-sans">
                 등록된 영상이 없습니다.
